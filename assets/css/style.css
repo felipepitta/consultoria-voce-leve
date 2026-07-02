@@ -210,13 +210,13 @@ em {
   align-items: center;
   justify-content: center;
   box-shadow: var(--sombra);
+  overflow: hidden;
 }
 
-.sobre__avatar span {
-  font-family: "Poppins", sans-serif;
-  font-size: 3rem;
-  font-weight: 700;
-  color: var(--branco);
+.sobre__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .sobre__text {
@@ -304,6 +304,12 @@ em {
   font-size: 1.2rem;
 }
 
+.checklist__icon {
+  font-size: 1.3rem;
+  margin-right: 12px;
+  vertical-align: middle;
+}
+
 /* Bonus */
 .bonus__grid {
   display: grid;
@@ -356,6 +362,20 @@ em {
   background: var(--branco);
   border-radius: var(--raio);
   padding: 28px;
+  text-align: center;
+}
+
+.depoimento__foto {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 16px;
+  border: 3px solid var(--verde-claro);
+}
+
+.depoimento p {
+  text-align: left;
 }
 
 .depoimento p {
